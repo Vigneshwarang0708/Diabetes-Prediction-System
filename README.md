@@ -10,6 +10,10 @@ This project demonstrates an end-to-end Machine Learning workflow, from data pre
 
 Users can enter patient information and receive a model prediction along with the positive-class probability.
 
+## 🚀 Live Demo
+
+https://diabetes-prediction-system-knyf3brtaacfsy3qsc2hyq.streamlit.app/
+
 ## ✨ Features
 
 - Interactive and responsive Streamlit interface.
